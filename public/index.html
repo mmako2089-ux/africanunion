@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>African Union Development — Sponsored by Tigo Pesa</title>
+    <meta name="description" content="African Union Development initiative — community projects, impact, partners. Sponsored by Tigo Pesa." />
+    <style>
+         :root {
+            --primary: #ff6f00;
+            --accent: #0b6e4f;
+            --muted: #6b7280;
+            --bg: #f8fafb;
+            --card: #ffffff;
+            --max-width: 1100px;
+            --radius: 14px;
+            font-family: Inter, sans-serif;
+        }
+        
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: #072029;
+            line-height: 1.45;
+            padding: 16px;
+            display: flex;
+            justify-content: center;
+            font-size: 16px;
+        }
+        
+        .site {
+            width: 100%;
+            max-width: var(--max-width)
+        }
+        
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 22px;
+            gap: 10px;
+            padding: 14px 18px;
+            border-radius: 12px;
+            background: #064e3b;
+            color: #fff
+        }
+        
+        .brand h1 {
+            font-size: 20px;
+            margin: 0
+        }
+        
+        .brand p {
+            margin: 0;
+            font-size: 13px;
+            color: #d1fae5
+        }
+        
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center
+        }
+        
+        .btn {
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: var(--card);
+            cursor: pointer;
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            border: 1px solid #eee;
+            white-space: nowrap
+        }
+        
+        .btn-primary {
+            background: linear-gradient(90deg, var(--accent), #0b8a66);
+            color: #fff;
+            border: none;
+            font-weight: bold
+        }
+        
+        .card {
+            padding: 22px;
+            border-radius: var(--radius);
+            margin-bottom: 18px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            animation: colorShift 6s infinite alternate ease-in-out
+        }
+        
+        footer {
+            margin-top: 20px;
+            padding: 18px;
+            border-radius: 12px;
+            background: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px
+        }
+        
+        input {
+            display: block;
+            margin-bottom: 10px;
+            padding: 10px;
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 12px;
+            margin-top: 16px
+        }
+        
+        .project {
+            padding: 14px;
+            border-radius: 12px;
+            background: #fff;
+            border: 1px solid #eee
+        }
+        
+        .project h4 {
+            margin: 0 0 8px
+        }
+        
+        .project p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14px
+        }
+        
+        @keyframes colorShift {
+            0% {
+                background: #ffffff;
+            }
+            50% {
+                background: #dbeafe;
+            }
+            /* light blue */
+            100% {
+                background: #ffedd5;
+            }
+            /* light orange */
+        }
+        
+        @media (max-width:600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start
+            }
+            nav {
+                width: 100%;
+                justify-content: flex-start
+            }
+            footer {
+                flex-direction: column;
+                align-items: flex-start
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="site">
+        <header>
+            <div class="brand">
+                <h1>African Union Development</h1>
+                <p>Sponsored by Tigo Pesa</p>
+            </div>
+            <nav>
+                <a class="btn" href="page.html">About</a>
+                <a class="btn" href="page.html">Projects</a>
+                <a class="btn" href="page.html">Impact</a>
+                <a class="btn" href="page.html">Register</a>
+                <a class="btn" href="page.html">Login</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="card" id="about">
+                <h2>About Us</h2>
+                <p>We partner with leaders and communities to support projects in healthcare, education, small business finance and clean energy — enabled by Tigo Pesa's mobile payments and outreach.</p>
+            </section>
+
+            <section class="card" id="projects">
+                <h2>Featured Projects</h2>
+                <div class="projects">
+                    <article class="project">
+                        <h4>Solar Clinics — Tanzania</h4>
+                        <p>Solar microgrids for rural clinics, improving maternal and child care.</p>
+                    </article>
+                    <article class="project">
+                        <h4>GirlsTech Labs — Ghana</h4>
+                        <p>STEM labs and mentorship for girls age 12–18.</p>
+                    </article>
+                    <article class="project">
+                        <h4>Smallholder Market Link — Kenya</h4>
+                        <p>Digital market access and mobile-pay solutions for farmers.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="card" id="impact">
+                <h2>Our Impact</h2>
+                <p>We publish quarterly reports, beneficiary stories, and independent audits to ensure transparency and trust in every initiative.</p>
+            </section>
+
+            <footer>
+                <div>
+                    <strong>African Union Development</strong>
+                    <div class="muted">Powered by Tigo Pesa</div>
+                </div>
+                <div>
+                    <a class="btn" href="#contact">Contact</a>
+                    <a class="btn" href="#reports">Reports</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        function handleRegister(e) {
+            e.preventDefault();
+            alert('Registration submitted!');
+            return false;
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            alert('Login submitted!');
+            return false;
+        }
+    </script>
+</body>
+
+</html>
